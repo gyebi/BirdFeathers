@@ -7,6 +7,8 @@ val FarmGreen = Color(0xFF388E3C)           // Vibrant "vegetation" green
 val FarmGreenDark = Color(0xFF20632C)
 val FarmGreenLight = Color(0xFF66BB6A)
 
+val LightBlue = Color(0xFF2196F3)
+
 // Gold/Yellow (for accents/highlights)
 val HarvestGold = Color(0xFFFBC02D)
 val WheatBeige = Color(0xFFFFF8E1)          // Soft wheat-like background

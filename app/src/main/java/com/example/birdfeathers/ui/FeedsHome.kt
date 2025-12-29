@@ -64,12 +64,15 @@ fun FeedsHome(
                 ){
                     Text("Feed Calculators")
                 }
+                /*
                 Button(
                     onClick ={ navController.navigate("feed_stock") },
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text("Feed Stock")
                 }
+
+                 */
                 Button(
                     onClick = { openPdf(context, "PoultryFeedReference.pdf") },
                     modifier = Modifier.fillMaxWidth()

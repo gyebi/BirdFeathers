@@ -465,6 +465,7 @@ import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.rounded.Email
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material3.*
+import androidx.compose.material3.MaterialTheme.colorScheme
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -485,6 +486,7 @@ import androidx.navigation.compose.rememberNavController
 import com.example.birdfeathers.GoogleSignInUtils
 import com.example.birdfeathers.R
 import com.example.birdfeathers.app.theme.FarmGreen
+import com.example.birdfeathers.app.theme.LightBlue
 import com.example.birdfeathers.app.theme.RichEarth
 import com.example.birdfeathers.ui.theme.BirdFeathersTheme
 import com.example.birdfeathers.viewmodel.LoginState
@@ -570,7 +572,7 @@ fun LoginSignUp(
         OutlinedTextField(
             value = emailOrPhone,
             onValueChange = { emailOrPhone = it },
-            placeholder = { Text("Email or Phone") },
+            placeholder = { Text("Email") },
             leadingIcon = { Icon(Icons.Rounded.Email, contentDescription = null) },
             singleLine = true,
             shape = RoundedCornerShape(12.dp),
@@ -608,7 +610,8 @@ fun LoginSignUp(
         OutlinedButton(
             onClick = { viewModel.login(emailOrPhone, password) },
             enabled = loginState !is LoginState.Loading,
-            colors = ButtonDefaults.buttonColors(containerColor = FarmGreen),            modifier = Modifier
+            colors = ButtonDefaults.buttonColors(containerColor = LightBlue),
+            modifier = Modifier
                 .fillMaxWidth()
                 .height(56.dp),
             shape = RoundedCornerShape(16.dp),
@@ -673,10 +676,10 @@ fun LoginSignUp(
 
         Spacer(modifier = Modifier.height(16.dp))
 
-        Text("or", fontSize = 30.sp, textAlign = TextAlign.Center)
+        //Text("or", fontSize = 30.sp, textAlign = TextAlign.Center)
 
-        Spacer(modifier = Modifier.height(16.dp))
-
+        //Spacer(modifier = Modifier.height(16.dp))
+/*
         // Google Sign-In Button
         OutlinedButton(
             onClick = {
@@ -719,15 +722,15 @@ fun LoginSignUp(
                 Text("Continue with Google", color = Color.Black, fontSize = 18.sp)
             }
         }
-
+*/
         Spacer(modifier = Modifier.height(16.dp))
 
         // Sign-up text
         Text(
             text = "Need help signing in? Register!",
-            color = MaterialTheme.colorScheme.primary,
+            color = Color.Black,
             fontWeight = FontWeight.ExtraBold,
-            fontSize = 18.sp,
+            fontSize = 15.sp,
             modifier = Modifier.clickable {
                 navController.navigate("signup")
             }

@@ -80,11 +80,11 @@ fun Dashboard(
         topBar = {
             TopBarWithMenu(onMenuItemSelected = { item ->
                 when (item) {
-                    "Chicken Stats" -> navController.navigate("chicken_count_route")
+                    //"Chicken Stats" -> navController.navigate("chicken_count_route")
                     "Financials" -> navController.navigate("financials_home")
                     "Feed Schedule" -> navController.navigate("feeds_home")
                     "Eggs Collection" -> navController.navigate("egg_collection_home")
-                    "Total Eggs Collected" -> navController.navigate("daily_egg_collection_route")
+                    //"Total Eggs Collected" -> navController.navigate("daily_egg_collection_route")
                     "Eggs Chart" -> navController.navigate("egg_collection_chart")
                 }
             })
@@ -119,7 +119,7 @@ fun Dashboard(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    AnalyticsCard(eggStatsViewModel)
+                    //AnalyticsCard(eggStatsViewModel)
 
                     Spacer(modifier = Modifier.height(16.dp))
 
